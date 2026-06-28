@@ -4,8 +4,7 @@ import TaskForm from "./components/TaskForm";
 import TaskCard from "./components/TaskCard";
 import FilterBar from "./components/FilterBar";
 
-const API = "http://localhost:5000/api/tasks";
-
+const API = "https://task-tracker-g5zo.onrender.com/api/tasks";
 export default function App() {
   const [tasks, setTasks] = useState([]);
   const [loading, setLoading] = useState(true);
